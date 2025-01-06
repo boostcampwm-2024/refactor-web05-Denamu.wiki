@@ -1,7 +1,7 @@
 <h1>소개</h1>
 <ul>
   <li><a href="https://github.com/boostcampwm-2024/web05-Denamu/wiki">🎋 ORIGIN WIKI</a></li>
-  <li><a href="https://github.com/boostcampwm-2024/refactor-web05-Denamu/wiki">🎋 HOME</a></li>
+  <li><a href="https://github.com/boostcampwm-2024/refactor-web05-Denamu/wiki">🏠 HOME</a></li>
   <li><a href="https://github.com/boostcampwm-2024/refactor-web05-Denamu/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">🤼 팀원 소개</a></li>
   <li><a href="https://github.com/boostcampwm-2024/refactor-web05-Denamu/wiki/%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81">🛠️ 리팩토링</a></li>
 </ul>
