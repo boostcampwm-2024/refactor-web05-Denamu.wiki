@@ -21,6 +21,7 @@
  
 <h1>회의록</h1>
 <h3>1주차</h3>
+<ul>
   <li><a href="https://github.com/boostcampwm-2024/refactor-web05-Denamu/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98">📆 계획 회의</a></li>
 </ul>
 <h3>2주차</h3>
