@@ -18,7 +18,6 @@
     <li><a href="https://github.com/boostcampwm-2024/refactor-web05-Denamu/wiki/%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-FE">프론트 리팩토링</a></li>
 </ul>
 
- 
 <h1>회의록</h1>
 <h3>1주차</h3>
 <ul>
@@ -32,6 +31,7 @@
 </ul>
 <h3>3주차</h3>
 <ul>
+  <li><a href="https://github.com/boostcampwm-2024/refactor-web05-Denamu/wiki/3%EC%A3%BC%EC%B0%A8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98">📆 계획 회의</a>
 </ul>
 <h3>4주차</h3>
 <ul>
