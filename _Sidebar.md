@@ -36,6 +36,7 @@
 <h3>4주차</h3>
 <ul>
   <li><a href="https://github.com/boostcampwm-2024/refactor-web05-Denamu/wiki/4%EC%A3%BC%EC%B0%A8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98">📆 계획 회의</a>
+  <li><a href="https://github.com/boostcampwm-2024/refactor-web05-Denamu/wiki/4%EC%A3%BC%EC%B0%A8-%EB%A6%B4%EB%A6%AC%EC%A6%88-%EB%85%B8%ED%8A%B8">📓 릴리즈 노트</a>
 </ul>
 <h3>5주차</h3>
 <ul>
