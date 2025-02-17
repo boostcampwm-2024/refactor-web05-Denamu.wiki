@@ -46,28 +46,3 @@
 <ul>
   <li><a href="https://github.com/boostcampwm-2024/refactor-web05-Denamu/wiki/6%EC%A3%BC%EC%B0%A8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98">📆 계획 회의</a>
 </ul>
-
-<h1> 기술 공유 </h1>
-<h3>박무성</h3>
-<ul>
-</ul>
-
-<h3>안성윤</h3>
-<ul>
-</ul>
-
-<h3>정명기</h3>
-<ul>
-</ul>
-
-<h3>조민석</h3>
-<ul>
-</ul>
-
-<h3>채준혁</h3>
-<ul>
-</ul>
-
-<h1>팀 회고</h1>
-<ul>
-</ul>
